@@ -35,8 +35,8 @@
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA.mp3"
     },
     {
-      "naam": "SLAM! (AAC)",
-      "url": "https://stream.slam.nl/slam_aac"
+      "naam": "SLAM!",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/slam_mp3"
     },
     {
       "naam": "Sky Radio",
